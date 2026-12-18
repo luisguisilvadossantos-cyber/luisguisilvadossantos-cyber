@@ -1,16 +1,19 @@
-## Hi there 👋
+Olá! Eu sou o Luis Guilherme 👋
 
-<!--
-**luisguisilvadossantos-cyber/luisguisilvadossantos-cyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estou estudando Desenvolvimento Front-end
 
-Here are some ideas to get you started:
+Sou estudante de programação e estou em constante aprendizado, desenvolvendo projetos e aprimorando minhas habilidades na área de tecnologia.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Atualmente, estou focado em aprender novas tecnologias, desenvolver aplicações e construir meu portfólio.
+
+Atualmente estudando:
+
+HTML
+
+CSS
+
+JavaScript
+
+Java e Programação Orientada a Objetos
+
+Git e GitHub
